@@ -1,10 +1,14 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「氷見大河港と白峰の隠れ湯」の東西線と景都線をたどる地図です。
+Minecraft 統合版の創作ワールド「桜ヶ丘の空中庭園と葦原の森」の東西線と景都線をたどる地図です。10地区、11駅を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
-[![都瀬から白峰までの沿線全体図と普通・快速の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
+[雪代](https://proxxxxxy.github.io/tose-map/#yukishiro)　[花嶺](https://proxxxxxy.github.io/tose-map/#hanamine)　[杜ノ沢](https://proxxxxxy.github.io/tose-map/#morinosawa)　[桜ヶ丘](https://proxxxxxy.github.io/tose-map/#sakuragaoka)
+
+[![都瀬から桜ヶ丘までの沿線全体図と普通・快速・特急・寝台特急の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
+
+桜ヶ丘の桃色の回廊は20の空中庭園を結びます。[花の駅舎](https://proxxxxxy.github.io/tose-map/#place/373)から東の庭園を通って[星のダイニング](https://proxxxxxy.github.io/tose-map/#place/432)へ。西側には山頂と湖畔を往復する[花のリフト](https://proxxxxxy.github.io/tose-map/#place/374)があります。葦原では[湖畔の太鼓橋](https://proxxxxxy.github.io/tose-map/#place/377)から星見岬の方へ散策できます。
 
 氷見では[北埠頭の大型客船](https://proxxxxxy.github.io/tose-map/#place/356)の階を切り替えて、乗船デッキから操舵室までたどれます。白峰では[温泉街の鉄橋](https://proxxxxxy.github.io/tose-map/#place/363)から川を南へ下ると、[雪見の湯](https://proxxxxxy.github.io/tose-map/#place/331)のある温泉街に着きます。山頂の下には[洞窟の湯](https://proxxxxxy.github.io/tose-map/#place/343)があります。
 
