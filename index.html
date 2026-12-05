@@ -4,6 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#fcfcf9">
+<meta name="description" content="都瀬から名砂、汐見台、氷見を経て白峰へ。東西線と景都線の駅や建物、温泉、商業施設をゲーム内の座標から探せます。">
+<meta property="og:title" content="都瀬沿線地図 ｜ 東西線と景都線">
+<meta property="og:image" content="https://proxxxxxy.github.io/tose-map/overview.png">
+<meta property="og:image:alt" content="都瀬から名砂を経て白峰へ向かう線路と各駅の周辺地形">
+<meta property="og:description" content="街を拡大して、駅、建物、フロアごとのお店を探せる創作ワールドの地図。">
 <title>都瀬沿線地図 ｜ 東西線と景都線</title>
 <style>
 *{box-sizing:border-box}
@@ -32,6 +37,8 @@ h1,h2,h3,p{margin:0}h1{font-size:23px;letter-spacing:.05em;font-weight:740;line-
 #tot{font-size:12px;color:var(--quiet);font-variant-numeric:tabular-nums}
 #up{justify-content:flex-start;width:27px;min-height:36px}
 #drawer{display:none}
+#share{display:flex;align-items:center;gap:4px;padding:6px 2px;color:var(--teal);font-weight:600;font-size:12px}
+#share svg{width:16px;height:16px}
 #cats{display:flex;flex-wrap:wrap;gap:6px;padding:1px 21px 14px}
 #cats button,.tag{font-size:12px;white-space:nowrap;padding:5px 10px;border-radius:6px;background:#ebf0eb;color:#355b55;font-weight:600}
 #cats button[aria-pressed="true"]{background:var(--teal);color:#fff}
@@ -99,7 +106,7 @@ canvas{touch-action:none;display:block;width:100%;height:100%;cursor:grab}
 @media(max-width:760px){
  body{display:flex;flex-direction:column;height:100dvh}
  #map{flex:1;order:1}
- aside{order:2;height:32%;min-height:208px;border-right:0;border-top:1px solid #cad8ce;box-shadow:0 -2px 8px #233d3710;transition:height .19s ease}
+ aside{order:2;height:37%;min-height:230px;border-right:0;border-top:1px solid #cad8ce;box-shadow:0 -2px 8px #233d3710;transition:height .19s ease}
  aside.more{height:62%}
  aside.small{height:93px;min-height:93px}
  header{display:block;padding:10px 15px 5px}
@@ -143,7 +150,7 @@ canvas{touch-action:none;display:block;width:100%;height:100%;cursor:grab}
 <input id="query" type="search" autocomplete="off" aria-label="街や建物、店名、X Z 座標を検索" placeholder="街・建物・店名・X Z 座標">
 <button type="button" id="cancel" hidden aria-label="検索をクリア">×</button></label>
 </header>
-<div id="top"><button id="up" hidden aria-label="ひとつ戻る"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><strong id="label">街を選ぶ</strong><span id="tot" aria-live="polite"></span><button id="drawer" aria-label="一覧の高さを切り替え"><svg viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></svg></button></div>
+<div id="top"><button id="up" hidden aria-label="ひとつ戻る"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><strong id="label">街を選ぶ</strong><span id="tot" aria-live="polite"></span><button id="share" hidden aria-label="この場所のリンクをコピー"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 13a5 5 0 0 0 7.4.5l3-3a5 5 0 0 0-7.1-7.1L11.6 5M14 11a5 5 0 0 0-7.4-.5l-3 3a5 5 0 0 0 7.1 7.1l1.7-1.6"/></svg>リンク</button><button id="drawer" aria-label="一覧の高さを切り替え"><svg viewBox="0 0 24 24"><path d="m5 15 7-7 7 7"/></svg></button></div>
 <div id="cats" hidden></div>
 <div id="list" role="region" aria-label="施設一覧"></div>
 <div id="legend"><div class="lines"><span><i style="--color:var(--orange)"></i>東西線</span><span><i style="--color:var(--red)"></i>景都線</span></div><p class="explain">景都線は都瀬から名砂まで東西線に直通。<br>快速は都瀬・名砂・白峰に停車します。</p></div>
@@ -170,7 +177,7 @@ function makeAtlas(canvas,data,palette,embed,change){
  const ctx=canvas.getContext('2d'), rows=data.places, T=data.towns, S=data.stations;
  const font='"Yu Gothic UI","Yu Gothic","Hiragino Sans","Meiryo",sans-serif';
  const muted=window.matchMedia('(prefers-reduced-motion: reduce)');
- let state={x:-1460,z:450,k:0,selected:-1,focus:-1,town:-1,tenant:-1,mode:'all',pin:null};
+ let state={x:-1460,z:450,k:0,selected:-1,focus:-1,town:-1,tenant:-1,floor:1,mode:'all',pin:null};
  let W=0,H=0,dpr=1,c=palette(),anim=0,motion=0,hits=[],hover=-1,zoomBase=1,last=0,raf=0,lastPt=null,displayed=[];
  const $=n=>Math.round(n).toLocaleString('en-US');
  function unpack(encoded){
@@ -327,7 +334,16 @@ function makeAtlas(canvas,data,palette,embed,change){
        if(!active&&state.focus>=0&&station&&state.focus!==0)continue;
        avoid.push([x-rr-1,y-rr-1,x+rr+1,y+rr+1])
     }
-    const tenant=rows[state.selected]?.shops?.[state.tenant];
+    const mall=rows[state.selected]?.shops,tenant=mall?.[state.tenant];
+    const shops=[];
+    if(mall&&k>=.85){
+       mall.forEach(([floor,name,type,px,pz],j)=>{
+          const x=sx(px),y=sz(pz);
+          if(floor!==state.floor||j===state.tenant||!clip(x,y,5,5))return;
+          const i=rows.length+j;
+          shops.push({x,y,name,i});avoid.push([x-5,y-5,x+5,y+5])
+       })
+    }
     if(tenant){
        const x=sx(tenant[3]),y=sz(tenant[4]);
        ctx.font='500 14px '+font;
@@ -370,6 +386,17 @@ function makeAtlas(canvas,data,palette,embed,change){
        if(sub){ctx.font='500 11px '+font;ctx.lineWidth=3.8;ctx.strokeText(sub,x,j+fs*.5+10);ctx.fillText(sub,x,j+fs*.5+10)}
        hits.push([...b,i])
     }
+    for(const {x,y,name,i} of shops){
+       dot(x,y,i===hover?6:4,c.halo,c.kinds[2],2);
+       hits.unshift([x-10,y-10,x+10,y+10,i]);
+       ctx.textAlign='center';ctx.textBaseline='middle';ctx.font='500 12px '+font;
+       const width=ctx.measureText(name).width+8;
+       for(const shift of [-17,17]){
+          const box=rect(x,y+shift,width,17);if(!box)continue;
+          avoid.push(box);hits.push([...box,i]);ctx.strokeStyle=c.halo;ctx.lineWidth=4;ctx.fillStyle=c.ink;
+          ctx.strokeText(name,x,y+shift);ctx.fillText(name,x,y+shift);break
+       }
+    }
     if(state.pin){
        let a=state.pin,x=sx(a[0]),y=sz(a[1]);dot(x,y,10,c.halo,c.ink,2);dot(x,y,5,c.ink);
        ctx.textAlign='center';ctx.font='500 13px '+font;ctx.strokeStyle=c.halo;ctx.lineWidth=4;
@@ -380,6 +407,7 @@ function makeAtlas(canvas,data,palette,embed,change){
        dot(x,y,9,c.halo,c.ink,2);dot(x,y,5,c.orange);
        ctx.font='500 14px '+font;ctx.textAlign='center';ctx.strokeStyle=c.halo;ctx.lineWidth=4;
        const s=a[0]+'F  '+a[1];ctx.strokeText(s,x,y-24);ctx.fillStyle=c.ink;ctx.fillText(s,x,y-24)
+       hits.unshift([x-9,y-9,x+9,y+9,rows.length+state.tenant])
     }
     stationGuide();
     // North and a true-distance scale.
@@ -406,19 +434,24 @@ function makeAtlas(canvas,data,palette,embed,change){
     }anim=requestAnimationFrame(tick)
  }
  function area(t,fast=false){
-    state.town=t;state.mode=t===-1?'all':'town';state.selected=-1;state.pin=null;state.tenant=-1;hover=-1;state.focus=-1;
+    state.town=t;state.mode=t===-1?'all':'town';state.selected=-1;state.pin=null;state.tenant=-1;state.floor=1;hover=-1;state.focus=-1;
     move(t<0?all():windowBox(...T[t].slice(2,6)),fast)
  }
  function select(i,sub=-1,fast=false){
     const o=rows[i];if(!o)return;
-    let t=sub>=0?o.shops[sub]:null;state.tenant=t?sub:-1;
+    let t=sub>=0?o.shops?.[sub]:null;state.tenant=t?sub:-1;
+    state.floor=t?t[0]:(state.selected===i?state.floor:1);
     state.pin=null;state.selected=i;state.town=o.d;state.mode='poi';hover=-1;
     const dims=o.n==='Weißer Garten'?[176,179]:[Math.max(114,o.r[0]*2.75),Math.max(84,o.r[1]*2.85)];
     const b=o.n==='Weißer Garten'?windowBox(-1868,-425,...dims):windowBox(o.x,o.z,...dims);
     if(t)move({x:t[3],z:t[4],k:Math.max(b.k,Math.min(8,W/89))},fast);
-    else move({...b,k:Math.max(b.k,Math.min(14,state.k))},fast)
+    else move({...b,k:o.shops||o.n==='Weißer Garten'?b.k:Math.max(b.k,Math.min(14,state.k))},fast)
  }
- function point(x,z){state.selected=-1;state.pin=[x,z];state.tenant=-1;state.mode='pin';move({x,z,k:Math.max(state.k,Math.min(8,W/158))})}
+ function floor(n){
+    if(!rows[state.selected]?.shops?.some(v=>v[0]===n))return;
+    state.floor=n;state.tenant=-1;hover=-1;draw();change(state)
+ }
+ function point(x,z,fast=false){state.selected=-1;state.pin=[x,z];state.tenant=-1;state.mode='pin';state.focus=-1;move({x,z,k:Math.max(state.k,Math.min(8,W/158))},fast)}
  function zoom(f,x=W/2,y=H/2,free=false){
     let a=wx(x),b=wz(y),k=kclamp(state.k*f);
     state.mode='pan';
@@ -442,6 +475,7 @@ function makeAtlas(canvas,data,palette,embed,change){
     return best
  }
  function tap(i,x,y){
+    if(i>=rows.length){if(rows[state.selected]?.shops)select(state.selected,i-rows.length);return}
     if(i>=0){
        const o=rows[i];
        if(o.i!=null&&o.i!==1&&overview()){area(o.d);return}
@@ -488,7 +522,7 @@ function makeAtlas(canvas,data,palette,embed,change){
        if(i<0&&now-last<330&&lastPt&&Math.hypot(x-lastPt[0],y-lastPt[1])<22)zoom(2,x,y);
        else tap(i,x,y);
        last=now;lastPt=[x,y]
-    }else{change(state);schedule()}
+    }else{if(state.k<=zoomBase*1.001){area(-1,true);return}change(state);schedule()}
  }
  for(const e of ['pointerup','pointercancel','lostpointercapture'])canvas.addEventListener(e,end);
  canvas.addEventListener('pointerleave',()=>{hover=-1;schedule();if(api.onPointer)api.onPointer(Math.round(state.x),Math.round(state.z),-1)});
@@ -496,7 +530,7 @@ function makeAtlas(canvas,data,palette,embed,change){
      e.preventDefault();const [x,y]=local(e);const delta=e.deltaY*(e.deltaMode===1?18:1);
      const a=wx(x),b=wz(y);stop();state.k=kclamp(state.k*Math.exp(-clamp(delta*(e.ctrlKey?.011:.0034),-.8,.8)));
      state.x=a-(x-W/2)/state.k;state.z=b-(y-H/2)/state.k;state.mode='pan';hover=-1;bound();
-     if(state.k<=zoomBase*1.001){Object.assign(state,all());state.mode='all';state.selected=-1;state.tenant=-1;state.town=-1;state.pin=null}
+     if(state.k<=zoomBase*1.001){Object.assign(state,all());state.mode='all';state.selected=-1;state.tenant=-1;state.town=-1;state.pin=null;state.focus=-1}
      schedule();clearTimeout(saveTimer);saveTimer=setTimeout(()=>change(state),140)
  },{passive:false});
  function restore(o){
@@ -506,6 +540,7 @@ function makeAtlas(canvas,data,palette,embed,change){
     bound();draw()
  }
  const api={state,area,select,zoom,theme,draw,restore,size,point,focus(i){state.focus=i;state.selected=-1;state.tenant=-1;state.pin=null;schedule();change(state)},pan(a,b){state.mode='pan';move({x:state.x+a/state.k,z:state.z+b/state.k,k:state.k})},clear(){state.tenant=-1;state.selected=-1;state.pin=null;state.mode='pan';schedule();change(state)},at:(x,z)=>[sx(x),sz(z)],pick:hit,labels:()=>displayed};
+ api.floor=floor;
  new ResizeObserver(size).observe(canvas);size();
  if(document.fonts)document.fonts.ready.then(schedule);return api
 }
@@ -519,6 +554,34 @@ const chevron='<svg viewBox="0 0 24 24" aria-hidden="true" class="v"><path d="m9
 const aside=document.querySelector('aside'),list=$('list'),q=$('query'),cats=$('cats');
 let cache='',fl=1,prevList=0,lastMessage,savedQ='',lastTown=-1;
 const map=makeAtlas($('atlas'),data,palette,false,s=>update(s));
+const townKey=towns.map(t=>t[1].toLowerCase());
+function fragment(s){
+ if(s.selected>=0)return '#place/'+s.selected+(s.tenant>=0?'/shop/'+s.tenant:R[s.selected].shops&&s.floor>1?'/floor/'+s.floor:'');
+ if(s.pin)return '#pin/'+s.pin.join('/');
+ return s.town>=0?'#'+townKey[s.town]:''
+}
+function openLink(hash){
+ const path=hash.slice(1).split('/'),t=townKey.indexOf(path[0]);
+ q.value='';cache='';fl=1;map.state.focus=-1;aside.classList.remove('more','small');
+ if(t>=0){map.area(t,true);return}
+ if(path[0]==='place'&&/^\d+$/.test(path[1])&&R[+path[1]]){
+    const i=+path[1],n=+path[3],shops=R[i].shops;
+    const j=path[2]==='shop'&&Number.isInteger(n)&&shops?.[n]?n:-1;
+    map.select(i,j,true);
+    if(path[2]==='floor'&&shops?.some(r=>r[0]===n))map.floor(n);
+    return
+ }
+ if(path[0]==='pin'&&path.length===3&&path.slice(1).every(v=>/^-?\d+$/.test(v))){
+    const x=+path[1],z=+path[2];
+    if(x>=-3750&&x<=655&&z>=-1160&&z<=2075){map.point(x,z,true);return}
+ }
+ map.area(-1,true)
+}
+function syncLink(s){
+ const link=fragment(s);
+ if(location.hash!==link)try{history.replaceState(null,'',location.href.split('#')[0]+link)}catch{}
+ const share=$('share');share.hidden=!link||!/^https?:$/.test(location.protocol);
+}
 function coords(x,z){return 'X '+Math.round(x)+'　Z '+Math.round(z)}
 function details(o){return towns[o.d][0]+'　'+C[o.c]+'　'+coords(o.x,o.z)}
 function button(t,small,c,attrs,active=false){
@@ -607,9 +670,13 @@ function poi(i,j){
  install(s+'</div>')
 }
 function update(s){
+ syncLink(s);fl=s.floor||1;
  $('crumb').hidden=s.mode==='all';$('crumb').querySelector('span').textContent=s.selected>=0&&s.town>=0?towns[s.town][0]+'全体へ':'全域へ';
  if(s.selected!==-1&&s.focus>=0&&R[s.selected].c!==s.focus)s.focus=-1;
  const signature=[s.town,s.selected,s.tenant,s.focus,q.value,s.pin].join('/');
+ if(cache===signature&&s.selected>=0&&R[s.selected].shops&&$('flbox')){
+    $('flbox').innerHTML=floors(s.selected,s.tenant)
+ }
  if(signature===cache)return;cache=signature;
  if(s.selected>=0){poi(s.selected,s.tenant)}
  else if(q.value.trim()){search()}
@@ -617,7 +684,7 @@ function update(s){
  else showTown(s.town,s.focus)
 }
 map.onDraw=s=>{$('status').textContent=coords(s.x,s.z);$('crumb').hidden=s.mode==='all';$('hint').hidden=s.mode!=='all'||!!q.value};
-map.onPointer=(x,z,i)=>{$('status').textContent=(i>=0?R[i].n.slice(0,16)+'  ':'')+coords(x,z)};
+map.onPointer=(x,z,i)=>{const name=R[i]?.n||R[map.state.selected]?.shops?.[i-R.length]?.[1];$('status').textContent=(name?name.slice(0,16)+'  ':'')+coords(x,z)};
 function back(){
  const s=map.state;
  if(s.tenant>=0){map.select(s.selected);return}
@@ -627,12 +694,12 @@ function back(){
  home()
 }
 async function copy(i){
- let t='/tp @s '+R[i].a.join(' ');
- try{await navigator.clipboard.writeText(t);msg('移動コマンドをコピーしました')}
+ const share=i===-1,t=share?location.href.split('#')[0]+fragment(map.state):'/tp @s '+R[i].a.join(' '),done=share?'この場所のリンクをコピーしました':'移動コマンドをコピーしました';
+ try{await navigator.clipboard.writeText(t);msg(done)}
  catch{
     const b=document.createElement('textarea');b.value=t;document.body.append(b);b.select();
     let ok=false;try{ok=document.execCommand('copy')}catch{}b.remove();
-    msg(ok?'移動コマンドをコピーしました':'表示中のコマンドを選択してコピーしてください')
+    msg(ok?done:share?'ブラウザのアドレスをコピーしてください':'表示中のコマンドを選択してコピーしてください')
  }
 }
 aside.addEventListener('click',e=>{
@@ -642,10 +709,11 @@ aside.addEventListener('click',e=>{
  else if(k.kind!=null){map.focus(+k.kind);cats.querySelector('[data-kind="'+k.kind+'"]')?.scrollIntoView({block:'nearest',inline:'nearest'})}
  else if(k.copy!=null)copy(+k.copy);
  else if(k.pin){const [x,z]=k.pin.split(',').map(Number);q.value='';q.blur();aside.classList.remove('more');map.point(x,z)}
- else if(k.f){fl=+k.f;$('flbox').innerHTML=floors(map.state.selected,map.state.tenant)}
+ else if(k.f){map.floor(+k.f)}
  else if(k.shop!=null)select(map.state.selected,+k.shop);
 });
 $('drawer').onclick=()=>aside.classList.toggle('more');
+$('share').onclick=()=>copy(-1);
 $('up').onclick=back;$('crumb').onclick=()=>map.state.selected>=0?locate(map.state.town):home();
 $('home').onclick=$('mhome').onclick=document.querySelector('.brand').onclick=home;
 $('plus').onclick=()=>map.zoom(1.8);$('minus').onclick=()=>map.zoom(1/1.8);
@@ -660,7 +728,9 @@ document.addEventListener('keydown',e=>{
  if(a){e.preventDefault();map.pan(...a)}
  if(e.key==='+'||e.key==='=')map.zoom(1.8);else if(e.key==='-')map.zoom(1/1.8);else if(e.key==='0')home()
 });
-update(map.state);map.draw();
+window.addEventListener('hashchange',()=>openLink(location.hash));
+if(location.hash)openLink(location.hash);else update(map.state);
+map.draw();
 
 })();
 </script>

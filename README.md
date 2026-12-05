@@ -2,10 +2,13 @@
 
 Minecraft 統合版の創作ワールド「白峰温泉と氷見の丘」の東西線と景都線をたどる地図です。
 
-[地図を開く](https://proxxxxxy.github.io/tose-map/)
+[地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
+
+[![都瀬から白峰までの沿線全体図と普通・快速の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
 
 - 駅名か一覧の街を選ぶと、その周辺を拡大します。ドラッグで移動し、ピンチかホイールで縮尺を変えられます。
 - 建物を選ぶと、用途とゲーム内の座標が分かります。大型商業施設ではフロアごとに店舗を探せます。
+- ウェブ版では「リンク」で街や店の場所を共有できます。たとえば[汐見台の円形ホテル](https://proxxxxxy.github.io/tose-map/#place/276)や[ガレリアモールの美容室](https://proxxxxxy.github.io/tose-map/#place/184/shop/13)へ直接移動できます。
 - 検索欄は「白峰 温泉」「寿司」などのキーワードや、`-3347 1718` のような X Z 座標に対応します。
 - 北は −Z、東は ＋X です。未調査の地形は余白になっています。
 
