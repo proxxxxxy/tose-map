@@ -1,6 +1,6 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「東西線・常盤橋と浦風」の東西線と景都線をたどる地図です。13地区、15駅、850地点を収録しています。
+Minecraft 統合版の創作ワールド「東西線・川辺の住まいと庭」の東西線と景都線をたどる地図です。13地区、15駅、909地点を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)　[浦風](https://proxxxxxy.github.io/tose-map/#urakaze)　[常盤橋](https://proxxxxxy.github.io/tose-map/#tokiwabashi)　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
@@ -8,10 +8,16 @@ Minecraft 統合版の創作ワールド「東西線・常盤橋と浦風」の�
 
 [![凪浜から桜ヶ丘までの沿線全体図と普通・快速・特急・寝台特急の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
 
+都瀬東口から常盤橋、浦風にかけて、川沿いの住宅街を歩けます。検索欄で「外階段」「雁行型」「L字型」「平面駐車場」「立体駐車場」を探せます。
+
+- 都瀬東口の[石窯の家](https://proxxxxxy.github.io/tose-map/#place/647)は、1階にパン工房が入る9階建て。川を渡った先には外階段のある[常盤・こならハイツ](https://proxxxxxy.github.io/tose-map/#place/706)があります。
+- 11階建ての住棟のそばに、常盤橋の[柊の丘公園](https://proxxxxxy.github.io/tose-map/#place/853)と[水瀬の杜公園](https://proxxxxxy.github.io/tose-map/#place/854)、浦風の[小島の庭公園](https://proxxxxxy.github.io/tose-map/#place/885)と[風鳴台公園](https://proxxxxxy.github.io/tose-map/#place/886)ができました。
+- 両地区に平面43か所と立体12か所の駐車場を追加しました。[水門筋立体駐車場](https://proxxxxxy.github.io/tose-map/#place/855)と[花園通り立体駐車場](https://proxxxxxy.github.io/tose-map/#place/887)は、屋上を含む3層です。
+
 都瀬東口と凪浜の間に、東西線の普通列車が停まる2駅ができました。駅名を選ぶと、改札や上下ホームの位置が分かります。
 
 - [常盤橋駅](https://proxxxxxy.github.io/tose-map/#place/668)の北口には[常盤橋百貨店](https://proxxxxxy.github.io/tose-map/#place/685)、南口には[常盤橋ゲートタワー](https://proxxxxxy.github.io/tose-map/#place/670)があります。川沿いの道をたどれるよう、83棟の入口を地図に載せました。
-- [浦風駅](https://proxxxxxy.github.io/tose-map/#place/669)の周りには94棟。港に近い[波止場の食市場](https://proxxxxxy.github.io/tose-map/#place/755)や[浦風シーサイドホテル28階の展望レストラン](https://proxxxxxy.github.io/tose-map/#place/753/floor/28)まで、フロアごとに探せます。
+- [浦風駅](https://proxxxxxy.github.io/tose-map/#place/669)の周りには94棟。港に近い[波止場の食市場](https://proxxxxxy.github.io/tose-map/#place/755)や[浦風シーサイドホテル17階の展望レストラン](https://proxxxxxy.github.io/tose-map/#place/753/floor/17)まで、フロアごとに探せます。
 
 都瀬の両端から丘と湖へ、65棟とその入口を追加しました。地図で建物を選ぶと階ごとの用途と座標を確認できます。
 
