@@ -1,12 +1,14 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「桜ヶ丘の空中庭園と葦原の森」の東西線と景都線をたどる地図です。10地区、11駅を収録しています。
+Minecraft 統合版の創作ワールド「桜ヶ丘の花宿と葦原の小径」の東西線と景都線をたどる地図です。10地区、11駅を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
 [雪代](https://proxxxxxy.github.io/tose-map/#yukishiro)　[花嶺](https://proxxxxxy.github.io/tose-map/#hanamine)　[杜ノ沢](https://proxxxxxy.github.io/tose-map/#morinosawa)　[桜ヶ丘](https://proxxxxxy.github.io/tose-map/#sakuragaoka)
 
 [![都瀬から桜ヶ丘までの沿線全体図と普通・快速・特急・寝台特急の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
+
+桜ヶ丘の宿はフロアを選ぶと客室の位置が分かります。[ホテル 花冠の5階](https://proxxxxxy.github.io/tose-map/#place/411/floor/5)や[水庭の宿 花筏](https://proxxxxxy.github.io/tose-map/#place/402)、[果樹園のホテル](https://proxxxxxy.github.io/tose-map/#place/408)を見比べてみてください。食事は[咲良マーケットの2階](https://proxxxxxy.github.io/tose-map/#place/407/floor/2)へ。葦原の小径は[湖畔喫茶 リュミエール](https://proxxxxxy.github.io/tose-map/#place/378)などの玄関から歩道までたどれます。
 
 桜ヶ丘の桃色の回廊は20の空中庭園を結びます。[花の駅舎](https://proxxxxxy.github.io/tose-map/#place/373)から東の庭園を通って[星のダイニング](https://proxxxxxy.github.io/tose-map/#place/432)へ。西側には山頂と湖畔を往復する[花のリフト](https://proxxxxxy.github.io/tose-map/#place/374)があります。葦原では[湖畔の太鼓橋](https://proxxxxxy.github.io/tose-map/#place/377)から星見岬の方へ散策できます。
 
