@@ -1,12 +1,18 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「凪浜・入り江と南岬のガラス駅」の東西線と景都線をたどる地図です。11地区、13駅を収録しています。
+Minecraft 統合版の創作ワールド「都瀬の丘と水辺・花の小駅」の東西線と景都線をたどる地図です。11地区、13駅を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
 [雪代](https://proxxxxxy.github.io/tose-map/#yukishiro)　[花嶺](https://proxxxxxy.github.io/tose-map/#hanamine)　[杜ノ沢](https://proxxxxxy.github.io/tose-map/#morinosawa)　[桜ヶ丘](https://proxxxxxy.github.io/tose-map/#sakuragaoka)
 
 [![凪浜から桜ヶ丘までの沿線全体図と普通・快速・特急・寝台特急の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
+
+都瀬の両端から丘と湖へ、65棟とその入口を追加しました。地図で建物を選ぶと階ごとの用途と座標を確認できます。
+
+- 西口の[水鏡タワー](https://proxxxxxy.github.io/tose-map/#place/619)から湖岸を巡り、[西の桟橋ホテル](https://proxxxxxy.github.io/tose-map/#place/621)や[小舟の茶屋](https://proxxxxxy.github.io/tose-map/#place/611)へ。
+- 東口の[東口リバーフロント](https://proxxxxxy.github.io/tose-map/#place/627)から山裾の道をたどると、[丘の喫茶室](https://proxxxxxy.github.io/tose-map/#place/632)や[入江の絵本館](https://proxxxxxy.github.io/tose-map/#place/648)があります。
+- [雪代](https://proxxxxxy.github.io/tose-map/#place/663)・[花嶺](https://proxxxxxy.github.io/tose-map/#place/665)・[杜ノ沢](https://proxxxxxy.github.io/tose-map/#place/667)の小駅に待合室と屋根付き跨線橋ができました。[桜ヶ丘](https://proxxxxxy.github.io/tose-map/#place/368)では五色の花壇が山腹に沿って続き、[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)では22棟の窓際や客室に家具を追加しました。
 
 普通列車で巡る3つの農村に、農家30軒、工房や牧場など12施設、田畑・牧草地・丸太の乾燥場など69区画と橋3本を追加しました。検索では「瓦屋根」「レンガ造り」「杜ノ沢 ベリー」のように建材や作物で探せます。
 
