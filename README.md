@@ -1,6 +1,6 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「海上都市 凪浜と花の丘」の東西線と景都線をたどる地図です。11地区、13駅を収録しています。
+Minecraft 統合版の創作ワールド「凪浜・入り江と南岬のガラス駅」の東西線と景都線をたどる地図です。11地区、13駅を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
@@ -13,6 +13,8 @@ Minecraft 統合版の創作ワールド「海上都市 凪浜と花の丘」の
 - 雪代の[井戸端の家](https://proxxxxxy.github.io/tose-map/#place/441)では、[囲炉裏の間](https://proxxxxxy.github.io/tose-map/#place/441/shop/1)から台所と寝室の位置を確認できます。[雪代川の屋根橋](https://proxxxxxy.github.io/tose-map/#place/450)を渡ると西岸のミルク工房へ出ます。
 - 花嶺では[製粉風車](https://proxxxxxy.github.io/tose-map/#place/473)から坂を下って、緑の屋根と赤いレンガが目印の[夕映えの家](https://proxxxxxy.github.io/tose-map/#place/486)へ。
 - 杜ノ沢の[木橋](https://proxxxxxy.github.io/tose-map/#place/525)の西に[スイートベリー畑](https://proxxxxxy.github.io/tose-map/#place/526)が広がります。北の[森林見張台](https://proxxxxxy.github.io/tose-map/#place/514/floor/4)は4階が展望階です。
+
+凪浜では海岸に沿う道と高層ビル22棟を描き直しました。[入り江の浜](https://proxxxxxy.github.io/tose-map/#place/595)からガラス張りの海上駅を眺めたら、[南岬の遊歩道](https://proxxxxxy.github.io/tose-map/#place/596)へ。[波待ち珈琲](https://proxxxxxy.github.io/tose-map/#place/591)、[潮風の温室](https://proxxxxxy.github.io/tose-map/#place/592)、[海光ギャラリー](https://proxxxxxy.github.io/tose-map/#place/593)を巡り、[潮見デッキ](https://proxxxxxy.github.io/tose-map/#place/594)から海を一望できます。
 
 東西線の普通列車が[都瀬東口](https://proxxxxxy.github.io/tose-map/#place/7)を経て[凪浜駅](https://proxxxxxy.github.io/tose-map/#place/550)まで延びました。北口の[白帆グランドホテル16階](https://proxxxxxy.github.io/tose-map/#place/554/floor/16)からは[空中庭園](https://proxxxxxy.github.io/tose-map/#place/584)へ、南口からは[マリーナ](https://proxxxxxy.github.io/tose-map/#place/585)へ出られます。
 
