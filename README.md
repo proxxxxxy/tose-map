@@ -1,12 +1,18 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「桜ヶ丘の花宿と葦原の小径」の東西線と景都線をたどる地図です。10地区、11駅を収録しています。
+Minecraft 統合版の創作ワールド「雪代・花嶺・杜ノ沢の農村紀行」の東西線と景都線をたどる地図です。10地区、11駅を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
 [雪代](https://proxxxxxy.github.io/tose-map/#yukishiro)　[花嶺](https://proxxxxxy.github.io/tose-map/#hanamine)　[杜ノ沢](https://proxxxxxy.github.io/tose-map/#morinosawa)　[桜ヶ丘](https://proxxxxxy.github.io/tose-map/#sakuragaoka)
 
 [![都瀬から桜ヶ丘までの沿線全体図と普通・快速・特急・寝台特急の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
+
+普通列車で巡る3つの農村に、農家30軒、工房や牧場など12施設、田畑・牧草地・丸太の乾燥場など69区画と橋3本を追加しました。検索では「瓦屋根」「レンガ造り」「杜ノ沢 ベリー」のように建材や作物で探せます。
+
+- 雪代の[井戸端の家](https://proxxxxxy.github.io/tose-map/#place/441)では、[囲炉裏の間](https://proxxxxxy.github.io/tose-map/#place/441/shop/1)から台所と寝室の位置を確認できます。[雪代川の屋根橋](https://proxxxxxy.github.io/tose-map/#place/450)を渡ると西岸のミルク工房へ出ます。
+- 花嶺では[製粉風車](https://proxxxxxy.github.io/tose-map/#place/473)から坂を下って、緑の屋根と赤いレンガが目印の[夕映えの家](https://proxxxxxy.github.io/tose-map/#place/486)へ。
+- 杜ノ沢の[木橋](https://proxxxxxy.github.io/tose-map/#place/525)の西に[スイートベリー畑](https://proxxxxxy.github.io/tose-map/#place/526)が広がります。北の[森林見張台](https://proxxxxxy.github.io/tose-map/#place/514/floor/4)は4階が展望階です。
 
 桜ヶ丘の宿はフロアを選ぶと客室の位置が分かります。[ホテル 花冠の5階](https://proxxxxxy.github.io/tose-map/#place/411/floor/5)や[水庭の宿 花筏](https://proxxxxxy.github.io/tose-map/#place/402)、[果樹園のホテル](https://proxxxxxy.github.io/tose-map/#place/408)を見比べてみてください。食事は[咲良マーケットの2階](https://proxxxxxy.github.io/tose-map/#place/407/floor/2)へ。葦原の小径は[湖畔喫茶 リュミエール](https://proxxxxxy.github.io/tose-map/#place/378)などの玄関から歩道までたどれます。
 
