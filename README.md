@@ -1,12 +1,18 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「東西線・川辺の住まいと庭」の東西線と景都線をたどる地図です。13地区、15駅、909地点を収録しています。
+Minecraft 統合版の創作ワールド「東西線・瑞ノ丘と星樹」の東西線と景都線をたどる地図です。19地区、21駅、1,447地点を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)　[浦風](https://proxxxxxy.github.io/tose-map/#urakaze)　[常盤橋](https://proxxxxxy.github.io/tose-map/#tokiwabashi)　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
 [雪代](https://proxxxxxy.github.io/tose-map/#yukishiro)　[花嶺](https://proxxxxxy.github.io/tose-map/#hanamine)　[杜ノ沢](https://proxxxxxy.github.io/tose-map/#morinosawa)　[桜ヶ丘](https://proxxxxxy.github.io/tose-map/#sakuragaoka)
 
-[![凪浜から桜ヶ丘までの沿線全体図と普通・快速・特急・寝台特急の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
+[![星樹・瑞ノ丘・桜ヶ丘を結ぶ沿線全体図と普通・快速・特急・寝台特急の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
+
+東西線の快速は[星樹](https://proxxxxxy.github.io/tose-map/#seiju)・[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)・[都瀬](https://proxxxxxy.github.io/tose-map/#tose)・[名砂](https://proxxxxxy.github.io/tose-map/#meisa)・[瑞ノ丘](https://proxxxxxy.github.io/tose-map/#mizuno-oka)に停まります。普通は片道8本、快速は片道2本です。
+
+- [星樹駅](https://proxxxxxy.github.io/tose-map/#place/913)から北へ歩くと、[スカイウォークの南樹](https://proxxxxxy.github.io/tose-map/#place/1447)があります。空中回廊を巡ったら、温室の間から[水鏡の連絡橋](https://proxxxxxy.github.io/tose-map/#place/1446)を渡って[星樹湾ホテルの屋上庭園](https://proxxxxxy.github.io/tose-map/#place/1441/floor/22)へ。
+- [瑞ノ丘駅](https://proxxxxxy.github.io/tose-map/#place/912)からは歩道橋で[ミライ百貨店](https://proxxxxxy.github.io/tose-map/#place/1435)や[文化会館](https://proxxxxxy.github.io/tose-map/#place/1437)へ行けます。
+- 新しい普通停車駅は、凪浜から星樹へ向かう[松ノ浦](https://proxxxxxy.github.io/tose-map/#place/916)・[青羽川](https://proxxxxxy.github.io/tose-map/#place/917)と、名砂から瑞ノ丘へ向かう[風樹台](https://proxxxxxy.github.io/tose-map/#place/914)・[森ノ瀬](https://proxxxxxy.github.io/tose-map/#place/915)です。
 
 都瀬東口から常盤橋、浦風にかけて、川沿いの住宅街を歩けます。検索欄で「外階段」「雁行型」「L字型」「平面駐車場」「立体駐車場」を探せます。
 
@@ -33,7 +39,7 @@ Minecraft 統合版の創作ワールド「東西線・川辺の住まいと庭�
 
 凪浜では海岸に沿う道と高層ビル22棟を描き直しました。[入り江の浜](https://proxxxxxy.github.io/tose-map/#place/595)からガラス張りの海上駅を眺めたら、[南岬の遊歩道](https://proxxxxxy.github.io/tose-map/#place/596)へ。[波待ち珈琲](https://proxxxxxy.github.io/tose-map/#place/591)、[潮風の温室](https://proxxxxxy.github.io/tose-map/#place/592)、[海光ギャラリー](https://proxxxxxy.github.io/tose-map/#place/593)を巡り、[潮見デッキ](https://proxxxxxy.github.io/tose-map/#place/594)から海を一望できます。
 
-東西線の普通列車が[都瀬東口](https://proxxxxxy.github.io/tose-map/#place/7)を経て[凪浜駅](https://proxxxxxy.github.io/tose-map/#place/550)まで延びました。北口の[白帆グランドホテル16階](https://proxxxxxy.github.io/tose-map/#place/554/floor/16)からは[空中庭園](https://proxxxxxy.github.io/tose-map/#place/584)へ、南口からは[マリーナ](https://proxxxxxy.github.io/tose-map/#place/585)へ出られます。
+東西線の普通列車で[都瀬東口](https://proxxxxxy.github.io/tose-map/#place/7)を経て[凪浜駅](https://proxxxxxy.github.io/tose-map/#place/550)へ。北口の[白帆グランドホテル16階](https://proxxxxxy.github.io/tose-map/#place/554/floor/16)からは[空中庭園](https://proxxxxxy.github.io/tose-map/#place/584)へ、南口からは[マリーナ](https://proxxxxxy.github.io/tose-map/#place/585)へ出られます。
 
 桜ヶ丘の宿はフロアを選ぶと客室の位置が分かります。[ホテル 花冠の5階](https://proxxxxxy.github.io/tose-map/#place/411/floor/5)や[水庭の宿 花筏](https://proxxxxxy.github.io/tose-map/#place/402)、[果樹園のホテル](https://proxxxxxy.github.io/tose-map/#place/408)を見比べてみてください。食事は[咲良マーケットの2階](https://proxxxxxy.github.io/tose-map/#place/407/floor/2)へ。葦原の小径は[湖畔喫茶 リュミエール](https://proxxxxxy.github.io/tose-map/#place/378)などの玄関から歩道までたどれます。
 
