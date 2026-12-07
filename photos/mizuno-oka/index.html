@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fbfaf6">
+<meta name="description" content="東西線・瑞ノ丘を50枚で歩く写真帖。駅の改札、空中歩道、花見坂や川沿いの街角から、都瀬沿線地図へ。">
+<meta property="og:title" content="瑞ノ丘を歩く ｜ 都瀬沿線地図">
+<meta property="og:description" content="丘の上の駅から、水辺の帰り道まで。東西線・瑞ノ丘の50景。">
+<meta property="og:image" content="https://proxxxxxy.github.io/tose-map/photos/mizuno-oka/01.jpg">
+<title>瑞ノ丘を歩く ｜ 都瀬沿線地図</title>
+<style>
+:root{--ink:#163935;--soft:#506962;--rule:#cdd6cf;--route:#df671d;--paper:#fbfaf6;color:var(--ink);background:var(--paper);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic Medium",Meiryo,sans-serif;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+body,h1,h2,p,figure{margin:0}
+a{color:inherit;text-decoration:none}
+a,button{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+button{background:none;color:inherit;font:inherit;border:0;cursor:pointer;padding:0}
+a:focus-visible,button:focus-visible{outline:3px solid var(--route);outline-offset:3px}
+.wrap{width:min(1080px,92%);margin:auto}
+header,footer,.topline,.tools,.arrows,nav,.lead,.chapter,.count,.byline,.toplink{display:flex;align-items:center}
+header,footer,.topline,.tools,.lead{justify-content:space-between}
+header{height:62px;border-bottom:1px solid var(--rule);font-weight:bold;font-size:15px}
+.toplink{gap:8px;min-height:44px}
+.toplink svg,.tools svg,button svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.byline{gap:10px;font-size:13px}
+.byline:before{content:"";width:30px;height:5px;border-radius:3px;background:var(--route)}
+.lead{padding:34px 0 25px;align-items:flex-end;gap:12px}
+h1{font-size:clamp(36px,5vw,62px);letter-spacing:.09em;line-height:1.23;font-weight:760}
+.latin,.fig,small,.count,.folio{font-variant-numeric:tabular-nums;font-family:Arial,sans-serif;font-weight:600}
+.latin{color:var(--soft);font-size:12px;letter-spacing:.2em;margin-top:8px}
+.folio{font-size:clamp(20px,3.5vw,36px);line-height:1.25;color:var(--ink)}
+.folio span{font-size:14px;margin-left:4px}
+nav{border-block:1px solid var(--rule);font-size:14px;font-weight:600;justify-content:space-between;gap:15px;white-space:nowrap}
+nav a{min-height:44px;display:flex;align-items:center;gap:7px}
+nav small,.fig{font-size:12px;letter-spacing:.06em;color:#a3460c}
+nav a:hover,footer a:hover,.tile:hover figcaption{color:#a3460c}
+section{padding:35px 0 42px;border-bottom:1px solid var(--rule);scroll-margin-top:6px}
+section:first-of-type{padding-top:24px}
+.chapter{gap:14px;flex-wrap:wrap;margin-bottom:18px}
+h2{font-size:clamp(22px,2.5vw,30px);letter-spacing:.06em;line-height:1.3}
+.chapter p{color:var(--soft);font-size:14px;line-height:1.75}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px 16px;align-items:start}
+.tile{display:block}
+.tile:first-child{grid-column:span 2;grid-row:span 2}
+.tile:first-child img{aspect-ratio:8/5}
+.tile img{display:block;aspect-ratio:8/5;object-fit:cover;width:100%;height:auto;background:#e5eae5}
+.tile figure{position:relative}
+figcaption{display:flex;gap:10px;align-items:baseline;font-size:14px;font-weight:550;margin-top:9px;line-height:1.55}
+.tile:first-child figcaption{font-size:16px}
+footer{gap:12px;font-size:13px;padding:30px 0 44px;line-height:1.85}
+footer p{color:var(--soft)}
+footer a{font-weight:600;white-space:nowrap}
+#viewer{box-sizing:border-box;border:0;padding:0;margin:0;background:#0c1617;color:white;width:100%;height:100%;max-width:none;max-height:none;overscroll-behavior:contain}
+#viewer::backdrop{background:#0c1617}
+#viewer[open]{display:flex;flex-direction:column;padding:max(6px,env(safe-area-inset-top)) max(12px,env(safe-area-inset-right)) max(10px,env(safe-area-inset-bottom)) max(12px,env(safe-area-inset-left))}
+html:has(#viewer[open]){overflow:hidden}
+.topline,.tools,.info{width:min(1240px,100%);margin:0 auto;flex-shrink:0}
+.topline{font-size:14px;min-height:48px}
+.count{font-size:14px;letter-spacing:.1em;gap:10px}
+.count:before{content:"";background:var(--route);width:25px;height:4px;border-radius:10px}
+#close,.arrows button{display:grid;place-items:center;width:48px;height:48px}
+#close{margin-right:-6px}
+.stage{flex:1;display:flex;min-height:0;align-items:center;justify-content:center;position:relative;touch-action:pan-y pinch-zoom}
+#photo{width:100%;height:100%;position:absolute;inset:0;object-fit:contain;user-select:none;-webkit-user-select:none}
+.info{padding:14px 6px 0}
+#caption{font-size:clamp(16px,2vw,20px);font-weight:bold;letter-spacing:.02em}
+#where{margin-top:4px;color:#bbcac6;font-size:13px}
+.tools{padding:10px 6px 2px;gap:18px;font-size:14px}
+.tools a{display:flex;align-items:center;min-height:44px;gap:6px;color:#edf5ef}
+.tools a:hover{text-decoration:underline}
+.arrows{margin-left:auto;gap:8px}
+.arrows button{border:1px solid #70817d;border-radius:50%}
+.arrows button:hover,#close:hover{background:#2f4443}
+@media(min-width:721px){
+.gallery{grid-template-columns:repeat(12,minmax(0,1fr))}
+.tile{grid-column:span 4}
+.tile:first-child{grid-column:span 8}
+.tile:nth-child(n+7){grid-column:span 3}
+}
+figcaption span:last-child{text-wrap:balance}
+@media(max-width:720px){
+header{height:52px;font-size:14px}
+.lead{padding:24px 0 18px}
+.latin{font-size:10px;margin-top:6px}
+.byline{font-size:12px}
+nav{gap:0;font-size:13px}
+nav a{justify-content:center}
+nav small{display:none}
+section{padding:28px 0 30px}
+section:first-of-type{padding-top:19px}
+.chapter{gap:4px;display:block;margin-bottom:14px}
+.chapter p{margin-top:5px;font-size:13px}
+.gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 10px}
+.tile:first-child,.tile:last-child{grid-row:auto;grid-column:1/-1}
+.tile:first-child img{aspect-ratio:8/5}
+figcaption{gap:6px;font-size:12px;line-height:1.6;margin-top:6px}
+.fig{font-size:11px}
+.tile:first-child figcaption,.tile:last-child figcaption{font-size:14px}
+footer{align-items:flex-start;flex-direction:column;font-size:12px}
+.tools{font-size:13px;gap:14px}
+.arrows{gap:7px}
+.arrows button{width:44px;height:44px}
+}
+@media(max-width:365px){nav,.tools{font-size:12px}.tools{gap:8px}.tools a svg{display:none}}
+@media(max-height:520px) and (orientation:landscape){
+#viewer[open]{padding-block:0}
+.stage{margin:0 65px}
+.topline,.tools,.info{position:absolute;z-index:1;pointer-events:none;left:0;width:100%;max-width:none;padding:0 10px}
+.topline{top:0}
+.info{bottom:0;text-align:center;padding:8px 110px;font-size:13px;background:linear-gradient(transparent,#000b)}
+#where{display:none}
+.tools a{display:inline-flex;position:fixed;top:0;left:calc(50% - 117px);justify-content:center;width:112px;pointer-events:auto;font-size:12px;text-shadow:0 1px 4px #000}
+.tools a#raw{left:calc(50% + 5px)}
+.topline{background:linear-gradient(#0009,transparent)}
+#caption{font-size:13px}
+.tools{top:calc(50% - 23px)}
+.arrows{width:100%;justify-content:space-between}
+button{pointer-events:auto}
+.count{font-size:11px;gap:0}.count:before{display:none}}
+</style>
+</head>
+<body id="top">
+<div class="wrap">
+<header><a class="toplink" href="../../#mizuno-oka"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12H4m7-7-7 7 7 7"/></svg>都瀬沿線地図</a><span class="byline">東西線</span></header>
+<main>
+<div class="lead"><div><h1>瑞ノ丘を歩く</h1><div class="latin" lang="en">MIZUNO-OKA</div></div><div class="folio">50<span>枚</span></div></div>
+<nav aria-label="写真の目次"><a href="#walk1"><small>01</small>駅前</a><a href="#walk2"><small>02</small>ホーム</a><a href="#walk3"><small>03</small>北口</a><a href="#walk4"><small>04</small>南口</a><a href="#walk5"><small>05</small>水辺</a></nav>
+<section id="walk1"><div class="chapter"><h2>駅のある丘</h2><p>白い駅舎から、丘の斜面に沿って広がる街を眺める。</p></div><div class="gallery"><a class="tile" href="01.jpg" data-map="../../#place/912" data-where="撮影位置　X -3410　Y 206　Z -152"><figure><img src="01.jpg" width="1536" height="960" fetchpriority="high" decoding="auto" alt="丘の上の瑞ノ丘駅"><figcaption aria-hidden="true"><span class="fig">01</span><span>丘の上の瑞ノ丘駅</span></figcaption></figure></a>
+<a class="tile" href="02.jpg" data-map="../../#pin/-3220/0" data-where="撮影位置　X -3430　Y 189　Z 227"><figure><img src="thumb/02.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="南西から望む駅前の街並み"><figcaption aria-hidden="true"><span class="fig">02</span><span>南西から望む駅前の街並み</span></figcaption></figure></a>
+<a class="tile" href="03.jpg" data-map="../../#pin/-3232/0" data-where="撮影位置　X -3027　Y 152　Z -8"><figure><img src="thumb/03.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="東から見た線路と街並み"><figcaption aria-hidden="true"><span class="fig">03</span><span>東から見た線路と街並み</span></figcaption></figure></a>
+<a class="tile" href="04.jpg" data-map="../../#place/912" data-where="撮影位置　X -3321　Y 131　Z -66"><figure><img src="thumb/04.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="高架ホームと斜面に沿う駅舎"><figcaption aria-hidden="true"><span class="fig">04</span><span>高架ホームと斜面に沿う駅舎</span></figcaption></figure></a>
+<a class="tile" href="05.jpg" data-map="../../#place/912" data-where="撮影位置　X -3245　Y 242　Z 7"><figure><img src="thumb/05.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="真上から見たホームの天窓"><figcaption aria-hidden="true"><span class="fig">05</span><span>真上から見たホームの天窓</span></figcaption></figure></a>
+<a class="tile" href="06.jpg" data-map="../../#place/1438" data-where="撮影位置　X -3101　Y 168　Z 141"><figure><img src="thumb/06.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="南テラスを囲む街並み"><figcaption aria-hidden="true"><span class="fig">06</span><span>南テラスを囲む街並み</span></figcaption></figure></a>
+<a class="tile" href="07.jpg" data-map="../../#pin/-3307/47" data-where="撮影位置　X -3307　Y 95　Z 47"><figure><img src="thumb/07.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="河岸通りをまたぐ白い歩道橋"><figcaption aria-hidden="true"><span class="fig">07</span><span>河岸通りをまたぐ白い歩道橋</span></figcaption></figure></a>
+<a class="tile" href="08.jpg" data-map="../../#place/912" data-where="撮影位置　X -3308　Y 110　Z 59"><figure><img src="thumb/08.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="南口の張り出し窓とデッキ"><figcaption aria-hidden="true"><span class="fig">08</span><span>南口の張り出し窓とデッキ</span></figcaption></figure></a>
+<a class="tile" href="09.jpg" data-map="../../#place/912" data-where="撮影位置　X -3223　Y 110　Z 55"><figure><img src="thumb/09.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="青いガラスが並ぶ駅の正面"><figcaption aria-hidden="true"><span class="fig">09</span><span>青いガラスが並ぶ駅の正面</span></figcaption></figure></a>
+<a class="tile" href="10.jpg" data-map="../../#place/912" data-where="撮影位置　X -3236　Y 95　Z 42"><figure><img src="thumb/10.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="柱の間から見える改札口"><figcaption aria-hidden="true"><span class="fig">10</span><span>柱の間から見える改札口</span></figcaption></figure></a></div></section>
+<section id="walk2"><div class="chapter"><h2>改札からホームへ</h2><p>東西線のオレンジの駅名標を目印に、線路の両端まで。</p></div><div class="gallery"><a class="tile" href="11.jpg" data-map="../../#place/912" data-where="撮影位置　X -3232　Y 94　Z 27"><figure><img src="11.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="瑞ノ丘駅の改札にて"><figcaption aria-hidden="true"><span class="fig">11</span><span>瑞ノ丘駅の改札にて</span></figcaption></figure></a>
+<a class="tile" href="12.jpg" data-map="../../#place/912" data-where="撮影位置　X -3232　Y 95　Z -1"><figure><img src="thumb/12.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="階段の間を抜けるコンコース"><figcaption aria-hidden="true"><span class="fig">12</span><span>階段の間を抜けるコンコース</span></figcaption></figure></a>
+<a class="tile" href="13.jpg" data-map="../../#place/912" data-where="撮影位置　X -3255　Y 95　Z 13"><figure><img src="thumb/13.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="売店前のベンチ"><figcaption aria-hidden="true"><span class="fig">13</span><span>売店前のベンチ</span></figcaption></figure></a>
+<a class="tile" href="14.jpg" data-map="../../#place/912" data-where="撮影位置　X -3196　Y 95　Z 11"><figure><img src="thumb/14.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="駅ナカのカフェカウンター"><figcaption aria-hidden="true"><span class="fig">14</span><span>駅ナカのカフェカウンター</span></figcaption></figure></a>
+<a class="tile" href="15.jpg" data-map="../../#place/912" data-where="撮影位置　X -3225　Y 95　Z -12"><figure><img src="thumb/15.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="ガラスに囲まれた階段"><figcaption aria-hidden="true"><span class="fig">15</span><span>ガラスに囲まれた階段</span></figcaption></figure></a>
+<a class="tile" href="16.jpg" data-map="../../#place/912" data-where="撮影位置　X -3208　Y 109　Z -6"><figure><img src="thumb/16.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="オレンジの東西線駅名標"><figcaption aria-hidden="true"><span class="fig">16</span><span>オレンジの東西線駅名標</span></figcaption></figure></a>
+<a class="tile" href="17.jpg" data-map="../../#place/912" data-where="撮影位置　X -3194　Y 109　Z 16"><figure><img src="thumb/17.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="ホームの端から見た待合ベンチ"><figcaption aria-hidden="true"><span class="fig">17</span><span>ホームの端から見た待合ベンチ</span></figcaption></figure></a>
+<a class="tile" href="18.jpg" data-map="../../#place/912" data-where="撮影位置　X -3290　Y 109　Z 3"><figure><img src="thumb/18.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="天窓の下を走る二本の線路"><figcaption aria-hidden="true"><span class="fig">18</span><span>天窓の下を走る二本の線路</span></figcaption></figure></a>
+<a class="tile" href="19.jpg" data-map="../../#pin/-3148/12" data-where="撮影位置　X -3148　Y 115　Z 12"><figure><img src="thumb/19.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="東側からホームを望む"><figcaption aria-hidden="true"><span class="fig">19</span><span>東側からホームを望む</span></figcaption></figure></a>
+<a class="tile" href="20.jpg" data-map="../../#pin/-3285/-6" data-where="撮影位置　X -3285　Y 110　Z -6"><figure><img src="thumb/20.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="街を見下ろす西側の高架"><figcaption aria-hidden="true"><span class="fig">20</span><span>街を見下ろす西側の高架</span></figcaption></figure></a></div></section>
+<section id="walk3"><div class="chapter"><h2>北口と花見坂</h2><p>百貨店から銀行へ。坂を上がると図書館や小さな公園が見えてくる。</p></div><div class="gallery"><a class="tile" href="21.jpg" data-map="../../#place/1439" data-where="撮影位置　X -3255　Y 102　Z -32"><figure><img src="21.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="百貨店へ続くガラス屋根の通路"><figcaption aria-hidden="true"><span class="fig">21</span><span>百貨店へ続くガラス屋根の通路</span></figcaption></figure></a>
+<a class="tile" href="22.jpg" data-map="../../#place/1435" data-where="撮影位置　X -3287　Y 147　Z -30"><figure><img src="thumb/22.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="丘に面したミライ百貨店"><figcaption aria-hidden="true"><span class="fig">22</span><span>丘に面したミライ百貨店</span></figcaption></figure></a>
+<a class="tile" href="23.jpg" data-map="../../#place/1435" data-where="撮影位置　X -3255　Y 95　Z -71"><figure><img src="thumb/23.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="ミライ百貨店の菓子売り場"><figcaption aria-hidden="true"><span class="fig">23</span><span>ミライ百貨店の菓子売り場</span></figcaption></figure></a>
+<a class="tile" href="24.jpg" data-map="../../#place/1436" data-where="撮影位置　X -3177　Y 102　Z -31"><figure><img src="thumb/24.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="歩道橋から望む瑞ノ丘銀行"><figcaption aria-hidden="true"><span class="fig">24</span><span>歩道橋から望む瑞ノ丘銀行</span></figcaption></figure></a>
+<a class="tile" href="25.jpg" data-map="../../#place/1436" data-where="撮影位置　X -3257　Y 158　Z -44"><figure><img src="thumb/25.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="銀行の高層部と北へ続く坂道"><figcaption aria-hidden="true"><span class="fig">25</span><span>銀行の高層部と北へ続く坂道</span></figcaption></figure></a>
+<a class="tile" href="26.jpg" data-map="../../#pin/-3200/-130" data-where="撮影位置　X -3200　Y 101　Z -130"><figure><img src="thumb/26.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="花の丘公園線から駅を振り返る"><figcaption aria-hidden="true"><span class="fig">26</span><span>花の丘公園線から駅を振り返る</span></figcaption></figure></a>
+<a class="tile" href="27.jpg" data-map="../../#place/978" data-where="撮影位置　X -3213　Y 118　Z -131"><figure><img src="thumb/27.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="坂の角に立つ中央図書館"><figcaption aria-hidden="true"><span class="fig">27</span><span>坂の角に立つ中央図書館</span></figcaption></figure></a>
+<a class="tile" href="28.jpg" data-map="../../#place/918" data-where="撮影位置　X -3277　Y 112　Z -155"><figure><img src="thumb/28.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="梢公園の小さな花壇"><figcaption aria-hidden="true"><span class="fig">28</span><span>梢公園の小さな花壇</span></figcaption></figure></a>
+<a class="tile" href="29.jpg" data-map="../../#place/918" data-where="撮影位置　X -3300　Y 149　Z -208"><figure><img src="thumb/29.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="梢公園と丘の交差点"><figcaption aria-hidden="true"><span class="fig">29</span><span>梢公園と丘の交差点</span></figcaption></figure></a>
+<a class="tile" href="30.jpg" data-map="../../#pin/-3220/-185" data-where="撮影位置　X -3113　Y 149　Z -233"><figure><img src="thumb/30.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="北の住宅街を縫う曲がり道"><figcaption aria-hidden="true"><span class="fig">30</span><span>北の住宅街を縫う曲がり道</span></figcaption></figure></a></div></section>
+<section id="walk4"><div class="chapter"><h2>南口の空中散歩</h2><p>文化会館から南テラスへ、建物の間を歩道橋で渡る。</p></div><div class="gallery"><a class="tile" href="31.jpg" data-map="../../#place/1439" data-where="撮影位置　X -3247　Y 101　Z 38"><figure><img src="31.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="デッキから見た河岸通り"><figcaption aria-hidden="true"><span class="fig">31</span><span>デッキから見た河岸通り</span></figcaption></figure></a>
+<a class="tile" href="32.jpg" data-map="../../#place/1437" data-where="撮影位置　X -3276　Y 102　Z 33"><figure><img src="thumb/32.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="みずの文化会館へ渡る"><figcaption aria-hidden="true"><span class="fig">32</span><span>みずの文化会館へ渡る</span></figcaption></figure></a>
+<a class="tile" href="33.jpg" data-map="../../#place/1437" data-where="撮影位置　X -3267　Y 88　Z 70"><figure><img src="thumb/33.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="みずの文化会館の書店"><figcaption aria-hidden="true"><span class="fig">33</span><span>みずの文化会館の書店</span></figcaption></figure></a>
+<a class="tile" href="34.jpg" data-map="../../#place/1439" data-where="撮影位置　X -3260　Y 102　Z 76"><figure><img src="thumb/34.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="空中でつながる南口のビル"><figcaption aria-hidden="true"><span class="fig">34</span><span>空中でつながる南口のビル</span></figcaption></figure></a>
+<a class="tile" href="35.jpg" data-map="../../#place/1439" data-where="撮影位置　X -3199　Y 102　Z 33"><figure><img src="thumb/35.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="ガラス屋根を抜けて南テラスへ"><figcaption aria-hidden="true"><span class="fig">35</span><span>ガラス屋根を抜けて南テラスへ</span></figcaption></figure></a>
+<a class="tile" href="36.jpg" data-map="../../#place/1438/floor/10" data-where="撮影位置　X -3185　Y 151　Z 69"><figure><img src="thumb/36.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="南テラスオフィスの窓際"><figcaption aria-hidden="true"><span class="fig">36</span><span>南テラスオフィスの窓際</span></figcaption></figure></a>
+<a class="tile" href="37.jpg" data-map="../../#pin/-3379/85" data-where="撮影位置　X -3324　Y 102　Z 139"><figure><img src="thumb/37.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="斜面を回り込む交差点"><figcaption aria-hidden="true"><span class="fig">37</span><span>斜面を回り込む交差点</span></figcaption></figure></a>
+<a class="tile" href="38.jpg" data-map="../../#place/920" data-where="撮影位置　X -3205　Y 92　Z 218"><figure><img src="thumb/38.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="南の坂道と山吹公園"><figcaption aria-hidden="true"><span class="fig">38</span><span>南の坂道と山吹公園</span></figcaption></figure></a>
+<a class="tile" href="39.jpg" data-map="../../#place/922" data-where="撮影位置　X -3207　Y 74　Z 152"><figure><img src="thumb/39.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="グランドホテルの木張りのロビー"><figcaption aria-hidden="true"><span class="fig">39</span><span>グランドホテルの木張りのロビー</span></figcaption></figure></a>
+<a class="tile" href="40.jpg" data-map="../../#pin/-3232/123" data-where="撮影位置　X -3151　Y 178　Z 265"><figure><img src="thumb/40.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="川のカーブとホテル街"><figcaption aria-hidden="true"><span class="fig">40</span><span>川のカーブとホテル街</span></figcaption></figure></a></div></section>
+<section id="walk5"><div class="chapter"><h2>水辺の帰り道</h2><p>小さな店と住宅が並ぶ坂道をたどり、もう一度駅の方へ。</p></div><div class="gallery"><a class="tile" href="41.jpg" data-map="../../#place/986" data-where="撮影位置　X -3084　Y 85　Z 176"><figure><img src="41.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="水辺の小径海鮮食堂"><figcaption aria-hidden="true"><span class="fig">41</span><span>水辺の小径海鮮食堂</span></figcaption></figure></a>
+<a class="tile" href="42.jpg" data-map="../../#place/1010" data-where="撮影位置　X -3144　Y 96　Z 51"><figure><img src="thumb/42.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="高架のそばの樫画材店"><figcaption aria-hidden="true"><span class="fig">42</span><span>高架のそばの樫画材店</span></figcaption></figure></a>
+<a class="tile" href="43.jpg" data-map="../../#place/1010" data-where="撮影位置　X -3134　Y 85　Z 27"><figure><img src="thumb/43.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="カウンターに並ぶ画材"><figcaption aria-hidden="true"><span class="fig">43</span><span>カウンターに並ぶ画材</span></figcaption></figure></a>
+<a class="tile" href="44.jpg" data-map="../../#pin/-3359/247" data-where="撮影位置　X -3359　Y 72　Z 247"><figure><img src="thumb/44.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="藤ヶ丘通りの集合住宅"><figcaption aria-hidden="true"><span class="fig">44</span><span>藤ヶ丘通りの集合住宅</span></figcaption></figure></a>
+<a class="tile" href="45.jpg" data-map="../../#pin/-3048/152" data-where="撮影位置　X -3048　Y 89　Z 152"><figure><img src="thumb/45.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="花見坂の分かれ道"><figcaption aria-hidden="true"><span class="fig">45</span><span>花見坂の分かれ道</span></figcaption></figure></a>
+<a class="tile" href="46.jpg" data-map="../../#place/928" data-where="撮影位置　X -3130　Y 82　Z 180"><figure><img src="thumb/46.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="空庭立体駐車場と川岸"><figcaption aria-hidden="true"><span class="fig">46</span><span>空庭立体駐車場と川岸</span></figcaption></figure></a>
+<a class="tile" href="47.jpg" data-map="../../#pin/-3409/31" data-where="撮影位置　X -3409　Y 70　Z 31"><figure><img src="thumb/47.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="水庭通りから丘を見上げる"><figcaption aria-hidden="true"><span class="fig">47</span><span>水庭通りから丘を見上げる</span></figcaption></figure></a>
+<a class="tile" href="48.jpg" data-map="../../#place/984" data-where="撮影位置　X -3430　Y 78　Z -45"><figure><img src="thumb/48.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="山吹自家焙煎珈琲と水辺の小道"><figcaption aria-hidden="true"><span class="fig">48</span><span>山吹自家焙煎珈琲と水辺の小道</span></figcaption></figure></a>
+<a class="tile" href="49.jpg" data-map="../../#pin/-3367/24" data-where="撮影位置　X -3482　Y 126　Z -42"><figure><img src="thumb/49.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="川を渡る高架と西の街並み"><figcaption aria-hidden="true"><span class="fig">49</span><span>川を渡る高架と西の街並み</span></figcaption></figure></a>
+<a class="tile" href="50.jpg" data-map="../../#pin/-3237/9" data-where="撮影位置　X -3056　Y 204　Z -237"><figure><img src="thumb/50.jpg" width="1536" height="960" loading="lazy" decoding="auto" alt="北東から眺める瑞ノ丘の全景"><figcaption aria-hidden="true"><span class="fig">50</span><span>北東から眺める瑞ノ丘の全景</span></figcaption></figure></a></div></section>
+</main>
+<footer><p>Minecraft 統合版のセーブデータから描画しました。<br>光や色、一部のブロックの見え方はゲーム画面と異なります。</p><a href="#top">先頭へ戻る ↑</a></footer>
+</div>
+<dialog id="viewer" aria-labelledby="caption">
+<div class="topline"><div class="count" id="count"></div><button id="close" aria-label="一覧へ戻る" autofocus><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></div>
+<div class="stage"><img id="photo" alt=""></div>
+<div class="info" aria-live="polite"><p id="caption"></p><p id="where"></p></div>
+<div class="tools">
+<a id="map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-8 8-13a8 8 0 0 0-16 0c0 5 8 13 8 13Z"/><circle cx="12" cy="9" r="2.8"/></svg>地図で見る</a>
+<a id="raw" target="_blank" rel="noopener">原寸で開く ↗</a>
+<div class="arrows">
+<button id="prev" aria-label="前の写真"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+<button id="next" aria-label="次の写真"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+</div></div>
+</dialog>
+<script>
+const $=s=>document.querySelector(s), tiles=[...document.querySelectorAll('.tile')], view=$('#viewer'), photo=$('#photo'), stage=$('.stage'), base=document.title;
+let index=0, start=null;
+const label=n=>String(n+1).padStart(2,'0');
+function show(n){
+ index=(n+tiles.length)%tiles.length;
+ const item=tiles[index], desc=item.querySelector('img').alt;
+ photo.alt=desc;photo.src=item.href;
+ $('#caption').textContent=desc; $('#where').textContent=item.dataset.where;
+ $('#map').href=item.dataset.map; $('#raw').href=item.href;
+ $('#count').textContent=label(index)+' / '+tiles.length;
+ document.title=desc+' ｜ 瑞ノ丘';
+ if(!view.open)view.showModal();
+}
+function route(){
+ const n=Number(location.hash.slice(1))-1;
+ if(Number.isInteger(n)&&n>=0&&n<tiles.length)show(n);
+ else{if(view.open)view.close();document.title=base}
+}
+function shift(k){show(index+k);history.replaceState(history.state,'','#'+label(index))}
+function exitView(){
+ if(history.state?.album)history.back();
+ else{history.replaceState(null,'',location.href.split('#')[0]);view.close();document.title=base;tiles[index].focus()}
+}
+if(typeof view.showModal==='function'){
+ tiles.forEach((t,i)=>t.addEventListener('click',e=>{
+  if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||e.button!==0)return;
+  e.preventDefault();history.pushState({album:true},'','#'+label(i));show(i)
+ }));
+ $('#close').onclick=exitView; $('#next').onclick=()=>shift(1); $('#prev').onclick=()=>shift(-1);
+ view.addEventListener('cancel',e=>{e.preventDefault();exitView()});
+ view.addEventListener('keydown',e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();shift(e.key==='ArrowLeft'?-1:1)}});
+ stage.addEventListener('touchstart',e=>{start=e.touches.length===1?e.touches[0]:null},{passive:true});
+ stage.addEventListener('touchend',e=>{
+  if(start&&e.changedTouches.length===1&&(!window.visualViewport||window.visualViewport.scale<=1.02)){
+   const dx=e.changedTouches[0].clientX-start.clientX,dy=e.changedTouches[0].clientY-start.clientY;
+   if(Math.abs(dx)>45&&Math.abs(dx)>Math.abs(dy)*1.4)shift(dx<0?1:-1)
+  }
+  start=null
+ },{passive:true});
+ stage.addEventListener('touchcancel',()=>{start=null});
+ window.addEventListener('hashchange',route);route()
+}
+</script>
+</body></html>

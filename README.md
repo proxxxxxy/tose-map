@@ -13,7 +13,7 @@ Minecraft 統合版の創作ワールド「東西線・ステリアデルタ」�
 - [ステリアデルタ駅](https://proxxxxxy.github.io/tose-map/#place/913)から北へ歩くと、白い人工樹が8本並ぶ庭園と[スカイウォークの南樹](https://proxxxxxy.github.io/tose-map/#place/1447)があります。空中回廊を巡ったら、温室の間から[水鏡の連絡橋](https://proxxxxxy.github.io/tose-map/#place/1446)を渡って[ステリア湾ホテルの屋上庭園](https://proxxxxxy.github.io/tose-map/#place/1441/floor/22)へ。
 - [南口デッキ](https://proxxxxxy.github.io/tose-map/#place/1452)からモールへ入り、8階の[スカイギャラリー](https://proxxxxxy.github.io/tose-map/#place/1450)を通って百貨街まで歩けます。途中の[リーフレジデンス](https://proxxxxxy.github.io/tose-map/#place/1023/floor/18)で18階へ上がると、隣の住棟まで続く[双葉の屋上庭園](https://proxxxxxy.github.io/tose-map/#place/1451)に出ます。
 - 駅の東には水盤を囲む金と白銀の輪が目印の[星環公園](https://proxxxxxy.github.io/tose-map/#place/1036)、北西には花の彫刻と滝がある[雲海彫刻公園](https://proxxxxxy.github.io/tose-map/#place/1065)があります。駅の南へ足を延ばすと、[潮騒テラス市場](https://proxxxxxy.github.io/tose-map/#place/1455)や[瑠璃の工房](https://proxxxxxy.github.io/tose-map/#place/1456)を巡れます。
-- [瑞ノ丘駅](https://proxxxxxy.github.io/tose-map/#place/912)からは歩道橋で[ミライ百貨店](https://proxxxxxy.github.io/tose-map/#place/1435)や[文化会館](https://proxxxxxy.github.io/tose-map/#place/1437)へ行けます。
+- [瑞ノ丘駅](https://proxxxxxy.github.io/tose-map/#place/912)からは歩道橋で[ミライ百貨店](https://proxxxxxy.github.io/tose-map/#place/1435)や[文化会館](https://proxxxxxy.github.io/tose-map/#place/1437)へ行けます。[瑞ノ丘の街歩き写真50枚](https://proxxxxxy.github.io/tose-map/photos/mizuno-oka/)はスマホで左右にめくれます。[画像フォルダ](photos/mizuno-oka/)から原寸のJPEGも開けます。
 - 新しい普通停車駅は、凪浜からステリアデルタへ向かう[松ノ浦](https://proxxxxxy.github.io/tose-map/#place/916)・[青羽川](https://proxxxxxy.github.io/tose-map/#place/917)と、名砂から瑞ノ丘へ向かう[風樹台](https://proxxxxxy.github.io/tose-map/#place/914)・[森ノ瀬](https://proxxxxxy.github.io/tose-map/#place/915)です。
 
 都瀬東口から常盤橋、浦風にかけて、川沿いの住宅街を歩けます。検索欄で「外階段」「雁行型」「L字型」「平面駐車場」「立体駐車場」を探せます。
