@@ -1,12 +1,16 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「東西線・瑞ノ丘・灯りの横丁」の東西線と景都線をたどる地図です。19地区、21駅、1,520地点を収録しています。
+Minecraft 統合版の創作ワールド「東西線・駅名標と行先案内」の東西線と景都線をたどる地図です。19地区、21駅、1,520地点を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)　[浦風](https://proxxxxxy.github.io/tose-map/#urakaze)　[常盤橋](https://proxxxxxy.github.io/tose-map/#tokiwabashi)　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
 [雪代](https://proxxxxxy.github.io/tose-map/#yukishiro)　[花嶺](https://proxxxxxy.github.io/tose-map/#hanamine)　[杜ノ沢](https://proxxxxxy.github.io/tose-map/#morinosawa)　[桜ヶ丘](https://proxxxxxy.github.io/tose-map/#sakuragaoka)
 
 [![ステリアデルタ・瑞ノ丘・桜ヶ丘を結ぶ沿線全体図と普通・快速・特急・寝台特急の停車駅](overview.png)](https://proxxxxxy.github.io/tose-map/)
+
+東西線の駅番号は[瑞ノ丘駅 T-03](https://proxxxxxy.github.io/tose-map/#place/912)から[ステリアデルタ駅 T-16](https://proxxxxxy.github.io/tose-map/#place/913)までです。検索欄に `T-12` または `T12` と入力すると[浦風駅](https://proxxxxxy.github.io/tose-map/#place/669)が見つかります。
+
+[全14駅のホームの駅名標と行先](sign-test/tozai.png)　·　[浦風駅の設置イメージ](sign-test/urakaze.jpg)
 
 東西線の快速は[ステリアデルタ](https://proxxxxxy.github.io/tose-map/#stellia-delta)・[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)・[都瀬](https://proxxxxxy.github.io/tose-map/#tose)・[名砂](https://proxxxxxy.github.io/tose-map/#meisa)・[瑞ノ丘](https://proxxxxxy.github.io/tose-map/#mizuno-oka)に停まります。普通は片道8本、快速は片道2本です。
 
