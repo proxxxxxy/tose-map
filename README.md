@@ -1,6 +1,8 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「東西線・景都線 都市交通改修」の沿線地図です。19地区、21駅、1,705地点を収録しています。
+Minecraft 統合版の創作ワールド「瑞ノ丘・西部旧道復元」の沿線地図です。19地区、21駅、1,609地点を収録しています。
+
+[瑞ノ丘駅前中央通り](https://proxxxxxy.github.io/tose-map/#place/1712) から [森ノ瀬駅前通り](https://proxxxxxy.github.io/tose-map/#place/1714) を経て [風樹台南通り](https://proxxxxxy.github.io/tose-map/#place/1716) まで、元の街路をつなぐ幹線を表示します。撤去した施設の共有リンクを開くと、元の位置を確認できます。
 
 駅を選ぶと、ゲーム内の発車時刻表と駅の店舗を見られます。[名砂駅 T-06・K-01](https://proxxxxxy.github.io/tose-map/#place/3) は東西線の1・4番線と景都線の2・3番線を使い分けます。景都線の駅番号は [桜ヶ丘駅 K-08](https://proxxxxxy.github.io/tose-map/#place/368) まで検索できます。
 
