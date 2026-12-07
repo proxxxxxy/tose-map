@@ -1,6 +1,8 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「瑞ノ丘・ステリアデルタ 並木坂と街並み」の沿線地図です。19地区、21駅、1,660地点を収録しています。
+Minecraft 統合版の創作ワールド「ステリアデルタ 水辺と街角」の沿線地図です。19地区、21駅、1,681地点を収録しています。
+
+[ステリアデルタ駅](https://proxxxxxy.github.io/tose-map/#place/913) の周辺では、湾に残った旧道を撤去し、東山通りをホテルの下でつなぎました。旧駐車場の [瑠璃テラス・タワー](https://proxxxxxy.github.io/tose-map/#place/1768) や、角地に建つ [雨音文庫](https://proxxxxxy.github.io/tose-map/#place/1769) と [三角窓の茶房](https://proxxxxxy.github.io/tose-map/#place/1770) など、新築22棟の入口と各階を地図で確認できます。
 
 [瑞ノ丘駅](https://proxxxxxy.github.io/tose-map/#place/912) と [ステリアデルタ駅](https://proxxxxxy.github.io/tose-map/#place/913) の周辺で、歩道と車道の勾配をそろえ、線路沿いの地形と駅前広場を整えました。外階段付きマンション41棟とオフィス10棟を追加しました。[瑞ノ丘西の杜ハイツ3号館](https://proxxxxxy.github.io/tose-map/#place/1724) や [デルタノーステラスハイツ1号館](https://proxxxxxy.github.io/tose-map/#place/1749) など、新築51棟の入口と各階の位置を確認できます。
 
