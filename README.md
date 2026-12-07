@@ -1,6 +1,6 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「東西線・水辺のテラスと邸宅街」の東西線と景都線をたどる地図です。19地区、21駅、1,494地点を収録しています。
+Minecraft 統合版の創作ワールド「東西線・瑞ノ丘・灯りの横丁」の東西線と景都線をたどる地図です。19地区、21駅、1,520地点を収録しています。
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)　[浦風](https://proxxxxxy.github.io/tose-map/#urakaze)　[常盤橋](https://proxxxxxy.github.io/tose-map/#tokiwabashi)　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
@@ -10,6 +10,7 @@ Minecraft 統合版の創作ワールド「東西線・水辺のテラスと邸�
 
 東西線の快速は[ステリアデルタ](https://proxxxxxy.github.io/tose-map/#stellia-delta)・[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)・[都瀬](https://proxxxxxy.github.io/tose-map/#tose)・[名砂](https://proxxxxxy.github.io/tose-map/#meisa)・[瑞ノ丘](https://proxxxxxy.github.io/tose-map/#mizuno-oka)に停まります。普通は片道8本、快速は片道2本です。
 
+- 瑞ノ丘駅の裏には、階段沿いに4軒が並ぶ[河岸小路](https://proxxxxxy.github.io/tose-map/#place/1502)があります。駅前中央通りを西へ進んで石段を上がると、20軒の店が集まる[宵待横丁](https://proxxxxxy.github.io/tose-map/#place/1501)に着きます。[ジャズ喫茶 黒猫の2階](https://proxxxxxy.github.io/tose-map/#place/1505/floor/2)にはレコード室があります。
 - 瑞ノ丘の北東では、[御影坂コート](https://proxxxxxy.github.io/tose-map/#place/1457)の書店から[けやき坂の湖見台](https://proxxxxxy.github.io/tose-map/#place/1478)へ。南西の[川辺テラス駐車場](https://proxxxxxy.github.io/tose-map/#place/1469)からは、木の階段を下りて[川辺の段床](https://proxxxxxy.github.io/tose-map/#place/1479)に出られます。
 - ステリアデルタの[星環コート](https://proxxxxxy.github.io/tose-map/#place/1480)と[天球カフェ](https://proxxxxxy.github.io/tose-map/#place/1490)の周りには、ガラスの丸天井を持つ邸宅が並びます。東側は[蘭の丘駐車場](https://proxxxxxy.github.io/tose-map/#place/1491)から[展望台](https://proxxxxxy.github.io/tose-map/#place/1499)まで歩けます。
 - [ステリアデルタ駅](https://proxxxxxy.github.io/tose-map/#place/913)から北へ歩くと、白い人工樹が8本並ぶ庭園と[スカイウォークの南樹](https://proxxxxxy.github.io/tose-map/#place/1447)があります。空中回廊を巡ったら、温室の間から[水鏡の連絡橋](https://proxxxxxy.github.io/tose-map/#place/1446)を渡って[ステリア湾ホテルの屋上庭園](https://proxxxxxy.github.io/tose-map/#place/1441/floor/22)へ。
