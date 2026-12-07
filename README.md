@@ -1,6 +1,10 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「東西線・駅名標と行先案内」の東西線と景都線をたどる地図です。19地区、21駅、1,520地点を収録しています。
+Minecraft 統合版の創作ワールド「東西線・景都線 都市交通改修」の沿線地図です。19地区、21駅、1,705地点を収録しています。
+
+駅を選ぶと、ゲーム内の発車時刻表と駅の店舗を見られます。[名砂駅 T-06・K-01](https://proxxxxxy.github.io/tose-map/#place/3) は東西線の1・4番線と景都線の2・3番線を使い分けます。景都線の駅番号は [桜ヶ丘駅 K-08](https://proxxxxxy.github.io/tose-map/#place/368) まで検索できます。
+
+[都瀬駅地下百貨街](https://proxxxxxy.github.io/tose-map/#place/1527)　·　[名砂のパン工房](https://proxxxxxy.github.io/tose-map/#place/1569)　·　[都瀬地下バイパス西口](https://proxxxxxy.github.io/tose-map/#place/1710)　·　[雪代農具小屋](https://proxxxxxy.github.io/tose-map/#place/1704)
 
 [地図を開く](https://proxxxxxy.github.io/tose-map/)　·　[凪浜](https://proxxxxxy.github.io/tose-map/#nagihama)　[浦風](https://proxxxxxy.github.io/tose-map/#urakaze)　[常盤橋](https://proxxxxxy.github.io/tose-map/#tokiwabashi)　[都瀬](https://proxxxxxy.github.io/tose-map/#tose)　[葦原](https://proxxxxxy.github.io/tose-map/#ashihara)　[名砂](https://proxxxxxy.github.io/tose-map/#meisa)　[汐見台](https://proxxxxxy.github.io/tose-map/#shiomidai)　[氷見](https://proxxxxxy.github.io/tose-map/#himi)　[白峰](https://proxxxxxy.github.io/tose-map/#shiramine)
 
