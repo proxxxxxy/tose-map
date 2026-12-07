@@ -1,6 +1,8 @@
 # 都瀬沿線地図
 
-Minecraft 統合版の創作ワールド「瑞ノ丘・西部旧道復元」の沿線地図です。19地区、21駅、1,609地点を収録しています。
+Minecraft 統合版の創作ワールド「瑞ノ丘・ステリアデルタ 平面街区」の沿線地図です。19地区、21駅、1,609地点を収録しています。
+
+[瑞ノ丘駅](https://proxxxxxy.github.io/tose-map/#place/912) と [ステリアデルタ駅](https://proxxxxxy.github.io/tose-map/#place/913) の周辺を街区ごとに平らにし、生活道路を引き直しました。[瑞ノ丘・グランドホテル](https://proxxxxxy.github.io/tose-map/#place/922) や [蘭の螺旋邸](https://proxxxxxy.github.io/tose-map/#place/1454) など、高さが変わった施設も従来のリンクから開けます。
 
 [瑞ノ丘駅前中央通り](https://proxxxxxy.github.io/tose-map/#place/1712) から [森ノ瀬駅前通り](https://proxxxxxy.github.io/tose-map/#place/1714) を経て [風樹台南通り](https://proxxxxxy.github.io/tose-map/#place/1716) まで、元の街路をつなぐ幹線を表示します。撤去した施設の共有リンクを開くと、元の位置を確認できます。
 
